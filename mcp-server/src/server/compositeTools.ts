@@ -93,7 +93,7 @@ export function registerCompositeTools(
         x: z.number().finite().optional(),
         y: z.number().finite().optional(),
         width: z.number().finite().positive().optional(),
-        aspectRatio: z.enum(['16:9', '4:3', '1:1', '3:2']).optional(),
+        aspectRatio: z.enum(['16:9', '4:3', '1:1', '3:2', '9:16']).optional(),
       }).strict().optional().describe('Camera frame position and size'),
     },
     async ({ elements, keyframes, sequences, duration, clipStart, clipEnd, cameraFrame }) => {

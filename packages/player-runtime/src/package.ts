@@ -32,6 +32,7 @@ const ASPECT_RATIO_VALUES: Readonly<Record<PlayerDimensions['aspectRatio'], numb
     '4:3': 4 / 3,
     '1:1': 1,
     '3:2': 3 / 2,
+    '9:16': 9 / 16,
   });
 const ASPECT_RATIO_TOLERANCE = 0.001;
 
@@ -371,7 +372,7 @@ function parseAttribution(input: unknown): void {
 }
 
 function parseAspectRatio(input: unknown): PlayerDimensions['aspectRatio'] {
-  if (input === '16:9' || input === '4:3' || input === '1:1' || input === '3:2') {
+  if (input === '16:9' || input === '4:3' || input === '1:1' || input === '3:2' || input === '9:16') {
     return input;
   }
   throw new PlayerPackageValidationError('Player aspect ratio is invalid');

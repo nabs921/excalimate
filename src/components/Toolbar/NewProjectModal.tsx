@@ -4,7 +4,7 @@ import { IconFilePlus } from '@tabler/icons-react';
 import { getExportResolution } from '../../stores/projectStore';
 import type { AspectRatio } from '../../stores/projectStore';
 
-const RATIOS: AspectRatio[] = ['16:9', '4:3', '1:1', '3:2'];
+const RATIOS: AspectRatio[] = ['16:9', '4:3', '1:1', '3:2', '9:16'];
 
 interface NewProjectModalProps {
   opened: boolean;

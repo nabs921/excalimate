@@ -24,7 +24,7 @@ import type { AspectRatio } from '../../stores/projectStore';
 import { useMcpLive } from '../../hooks/useMcpLive';
 import { useConsentStore } from '../../stores/consentStore';
 
-const RATIOS: AspectRatio[] = ['16:9', '4:3', '1:1', '3:2'];
+const RATIOS: AspectRatio[] = ['16:9', '4:3', '1:1', '3:2', '9:16'];
 
 export function FileControls() {
   const {

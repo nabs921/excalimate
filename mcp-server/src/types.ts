@@ -34,4 +34,5 @@ export const ASPECT_RATIOS: Readonly<Record<string, number>> = {
   '4:3': 4 / 3,
   '1:1': 1,
   '3:2': 3 / 2,
+  '9:16': 9 / 16,
 };

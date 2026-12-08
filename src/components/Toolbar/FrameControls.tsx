@@ -5,7 +5,7 @@ import { getExportResolution } from '../../stores/projectStore';
 import type { AspectRatio } from '../../stores/projectStore';
 import { trackCameraAction } from '../../services/analytics/posthog';
 
-const RATIOS: AspectRatio[] = ['16:9', '4:3', '1:1', '3:2'];
+const RATIOS: AspectRatio[] = ['16:9', '4:3', '1:1', '3:2', '9:16'];
 
 export function FrameControls() {
   const aspectRatio = useProjectStore((s) => s.cameraFrame.aspectRatio);

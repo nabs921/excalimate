@@ -354,7 +354,7 @@ export function registerAnimationTools(
       x: z.number().finite().optional().describe('Camera center X (scene coords)'),
       y: z.number().finite().optional().describe('Camera center Y (scene coords)'),
       width: z.number().finite().positive().optional().describe('Camera width (scene units)'),
-      aspectRatio: z.enum(['16:9', '4:3', '1:1', '3:2']).optional().describe('Aspect ratio'),
+      aspectRatio: z.enum(['16:9', '4:3', '1:1', '3:2', '9:16']).optional().describe('Aspect ratio'),
     },
     async ({ x, y, width, aspectRatio }) => {
       const state = ctx.getState();

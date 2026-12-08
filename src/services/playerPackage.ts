@@ -17,12 +17,14 @@ const OUTPUT_WIDTHS: Record<ProjectDocument['playback']['cameraFrame']['aspectRa
   '4:3': 1440,
   '1:1': 1080,
   '3:2': 1620,
+  '9:16': 1080,
 };
 const ASPECT_VALUES: Record<ProjectDocument['playback']['cameraFrame']['aspectRatio'], number> = {
   '16:9': 16 / 9,
   '4:3': 4 / 3,
   '1:1': 1,
   '3:2': 3 / 2,
+  '9:16': 9 / 16,
 };
 
 export async function generatePlayerPackage(

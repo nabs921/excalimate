@@ -74,7 +74,7 @@ for (const [index, template] of manifest.templates.entries()) {
     `${label} has invalid tags`,
   );
   assert(
-    ['16:9', '4:3', '1:1', '3:2'].includes(template.aspectRatio),
+    ['16:9', '4:3', '1:1', '3:2', '9:16'].includes(template.aspectRatio),
     `${label} has an invalid aspect ratio`,
   );
   assertHash(template.contentHash, `${label}.contentHash`);

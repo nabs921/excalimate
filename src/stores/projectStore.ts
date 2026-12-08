@@ -18,6 +18,7 @@ export const ASPECT_RATIOS: Record<AspectRatio, number> = {
   '4:3': 4 / 3,
   '1:1': 1,
   '3:2': 3 / 2,
+  '9:16': 9 / 16,
 };
 
 /** Final export resolutions (width in pixels). Height derived from aspect ratio. */
@@ -26,6 +27,7 @@ export const EXPORT_WIDTHS: Record<AspectRatio, number> = {
   '4:3': 1440,
   '1:1': 1080,
   '3:2': 1620,
+  '9:16': 1080,
 };
 
 export { CAMERA_FRAME_TARGET_ID };

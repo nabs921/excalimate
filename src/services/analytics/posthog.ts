@@ -143,7 +143,7 @@ export interface CreatorAnalyticsEventMap {
   };
   creator_template_used: {
     category: TemplateCategory;
-    aspect_ratio: '16:9' | '4:3' | '1:1' | '3:2';
+    aspect_ratio: '16:9' | '4:3' | '1:1' | '3:2' | '9:16';
   };
   creator_scene_state_captured: {
     element_count_bucket: '0' | '1-10' | '11-100' | '101-1000' | '1001+';
